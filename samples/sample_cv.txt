@@ -1,0 +1,22 @@
+Alex Rivera
+Data Analyst | Jersey City, NJ | open to remote
+
+SUMMARY
+Data analyst with 3 years of experience turning messy operational data into dashboards and
+decisions. Strong in SQL, Python (pandas) and Tableau.
+
+EXPERIENCE
+Data Analyst, Northwind Logistics (2023 - present)
+- Built Tableau dashboards tracking delivery SLAs for 40+ warehouses; cut late shipments 12%.
+- Automated weekly reporting with Python and Airflow, saving ~10 hours/week.
+- Wrote SQL models in Snowflake and dbt for finance and operations teams.
+
+Junior Analyst, Bright Retail (2022 - 2023)
+- Ran A/B test analysis for email campaigns using Python and statistics.
+- Maintained Excel and Power BI reports for store managers.
+
+EDUCATION
+B.S. Information Technology, Riverside State University, 2022
+
+SKILLS
+SQL, Python, pandas, Tableau, Power BI, Snowflake, dbt, Airflow, Excel, A/B testing, statistics

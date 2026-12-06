@@ -1,0 +1,18 @@
+<!doctype html><html><body>
+<h1>Data Analyst - Apply</h1>
+<form id="application" onsubmit="event.preventDefault(); document.body.innerHTML='<h2>Thank you for applying!</h2>';">
+  <label for="fn">First Name *</label><input id="fn" name="first_name" required>
+  <label for="ln">Last Name *</label><input id="ln" name="last_name" required>
+  <label for="em">Email *</label><input id="em" type="email" required>
+  <label for="ph">Phone</label><input id="ph" type="tel">
+  <label for="li">LinkedIn Profile</label><input id="li">
+  <label for="cv">Resume/CV *</label><input id="cv" type="file" required>
+  <div class="question"><label for="auth">Are you legally authorized to work in the United States? *</label>
+    <select id="auth" required><option>Select...</option><option>Yes</option><option>No</option></select></div>
+  <fieldset><legend>Will you now or in the future require visa sponsorship? *</legend>
+    <label><input type="radio" name="spons" value="y" required> Yes</label>
+    <label><input type="radio" name="spons" value="n"> No</label></fieldset>
+  <label for="why">Why do you want to work here?</label><textarea id="why"></textarea>
+  <label for="clearance">Do you hold an active security clearance? *</label><input id="clearance" required>
+  <button type="submit">Submit Application</button>
+</form></body></html>

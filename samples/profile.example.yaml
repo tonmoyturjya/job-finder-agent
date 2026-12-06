@@ -1,0 +1,115 @@
+# Sample profile (fictional person). Copy to workspace/profile.yaml or run `jobagent init --cv`.
+contact:
+  first_name: Alex
+  last_name: Rivera
+  email: alex.rivera@example.com
+  phone: +1 555 010 0000
+  city: Jersey City
+  state: NJ
+  country: United States
+  linkedin: https://www.linkedin.com/in/example
+  github: ''
+  website: ''
+headline: Data Analyst - SQL, Python, Tableau
+summary: Data analyst with 3 years of experience turning operational data into dashboards
+  and decisions.
+years_experience: 3
+seniority: mid
+skills:
+- SQL
+- Python
+- pandas
+- Tableau
+- Power BI
+- Snowflake
+- dbt
+- Airflow
+- Excel
+- A/B testing
+- Statistics
+experience:
+- id: e1
+  title: Data Analyst
+  company: Northwind Logistics
+  location: Newark, NJ
+  start: '2023'
+  end: Present
+  bullets:
+  - id: e1b1
+    text: Built Tableau dashboards tracking delivery SLAs for 40+ warehouses; cut
+      late shipments 12%.
+  - id: e1b2
+    text: Automated weekly reporting with Python and Airflow, saving about 10 hours per week.
+  - id: e1b3
+    text: Wrote SQL models in Snowflake and dbt for the finance and operations teams.
+- id: e2
+  title: Junior Analyst
+  company: Bright Retail
+  location: New York, NY
+  start: '2022'
+  end: '2023'
+  bullets:
+  - id: e2b1
+    text: Analyzed A/B tests for email campaigns using Python and statistics.
+  - id: e2b2
+    text: Maintained Excel and Power BI reports for store managers.
+projects: []
+education:
+- degree: B.S. Information Technology
+  school: Riverside State University
+  year: '2022'
+  details: []
+certifications: []
+work_auth:
+  authorized_countries:
+  - United States
+  needs_sponsorship: false
+  notes: ''
+eeo:
+  gender: Decline to self-identify
+  race: Decline to self-identify
+  hispanic_latino: Decline to self-identify
+  veteran: I don't wish to answer
+  disability: I don't wish to answer
+achievements: []
+preferences:
+  target_roles:
+  - Data Analyst
+  - Business Intelligence Analyst
+  - Analytics Engineer
+  locations:
+  - place: New York
+    modes:
+    - hybrid
+    - onsite
+    - remote
+  - place: Jersey City
+    modes:
+    - hybrid
+    - onsite
+  remote_anywhere: true
+  salary:
+    minimum: 85000
+    target: 100000
+    currency: USD
+    period: year
+  sectors:
+  - Logistics
+  - Retail
+  - E-commerce
+  - Fintech
+  sectors_strict: false
+  exclude_companies: []
+  exclude_keywords:
+  - unpaid
+  - commission only
+  min_match_score: 70
+  notice_period: 2 weeks
+  companies:
+    greenhouse:
+    - figma
+    - discord
+    lever:
+    - spotify
+    ashby:
+    - ramp

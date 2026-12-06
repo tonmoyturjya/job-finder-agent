@@ -1,0 +1,22 @@
+# One-click deploy on Render (render.com -> New -> Blueprint -> pick this repo).
+services:
+  - type: web
+    name: job-agent
+    runtime: docker
+    plan: starter            # needs a paid plan for the persistent disk below
+    healthCheckPath: /healthz
+    disk:
+      name: data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false          # paste in the Render dashboard
+      - key: JOBAGENT_PUBLIC_URL
+        sync: false          # e.g. https://job-agent.onrender.com
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: JOBAGENT_ALLOWED_EMAILS
+        sync: false          # optional: who may sign up, e.g. you@gmail.com,@yourschool.edu
